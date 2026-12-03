@@ -55,7 +55,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, hardware e 
 
 <div align="center">
 
-### ✧ My goals
+### My goals
 
 </div>
 
@@ -77,7 +77,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, hardware e 
 
 ---
 
-*Thanks for visiting my profile! *
+Thanks for visiting my profile! 
 
 </div>
 
