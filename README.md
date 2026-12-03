@@ -7,7 +7,7 @@ Em constante aprendizado, descobrindo novas possibilidades através da tecnologi
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&duration=3000&pause=1000&color=D8A7E8&center=true&vCenter=true&width=435&lines=Learning+something+new+every+day;Exploring+the+world+of+technology;Turning+ideas+into+knowledge" /></div>---
 
-### ♡ About me
+### About me
 
 </div>
 
@@ -69,7 +69,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, hardware e 
 
 <div align="center">
 
-### ♡ A little reminder
+###  A little reminder
 
 *"Give up my youth for my future."*
 
@@ -77,7 +77,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, hardware e 
 
 ---
 
-*Thanks for visiting my profile! ♡*
+*Thanks for visiting my profile! *
 
 </div>
 
