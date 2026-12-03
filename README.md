@@ -1,5 +1,5 @@
 ## 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=130&section=header&text=Renata%20Cazuza&fontSize=42&fontColor=d8a7e8&fontAlignY=50&animation=fadeIn" width="100%" /><br/>୨ৎ Welcome to my profile!
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=130&section=header&text=Renata%20Cazuza&fontSize=42&fontColor=d8a7e8&fontAlignY=50&animation=fadeIn" width="100%" /><br/>୨ Welcome to my profile!
 
 Information Technology Student
 
@@ -25,7 +25,7 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, hardware e 
 
 <div align="center">
 
-### ⌘ Technologies & Tools
+### Technologies & Tools
 
 **Languages**
 
